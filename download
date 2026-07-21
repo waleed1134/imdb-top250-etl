@@ -1,0 +1,20 @@
+# Scrape outputs / generated data
+*.csv
+Eng_Assignment.db
+debug_last_page.html
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
